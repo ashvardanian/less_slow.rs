@@ -16,6 +16,7 @@ fi
 stale=""
 [ "$(cat VERSION)" = "$version" ] || stale="$stale VERSION"
 grep -qxF "version = \"$version\"" Cargo.toml || stale="$stale Cargo.toml"
+[ "$(sed -n '/^name = "less_slow"$/{n;p;q;}' Cargo.lock)" = "version = \"$version\"" ] || stale="$stale Cargo.lock"
 if [ -n "$stale" ]; then
     echo "check-release: these files don't carry $version:$stale"
     exit 1

@@ -2,10 +2,11 @@
 name = "less_slow"
 version = "1.0.0"
 license = "Apache-2.0"
-edition = "2021"
+edition = "2024"
+rust-version = "1.100"
 
 [dependencies]
-criterion = "0.5" # For benchmarking
+criterion = "0.8" # For benchmarking
 async-stream = "0.3" # Pseudo-coroutines downloaded over 80 M times
 futures = "0.3"  
 chrono = { version = "0.4", features = ["std"] }

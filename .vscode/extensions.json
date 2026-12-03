@@ -1,0 +1,8 @@
+{
+    "recommendations": [
+        "rust-lang.rust-analyzer", // Rust language support
+        "aaron-bond.better-comments", // Colors the `// ?` prose and `// !` warnings
+        "streetsidesoftware.code-spell-checker", // Avoid typos
+        "tamasfe.even-better-toml", // For Cargo.toml
+    ]
+}
